@@ -166,9 +166,7 @@ REST API
 # 🏆 GitHub Trophies
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=satyamstellar&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15&column=4"/>
-
+  <img src="https://github-profile-trophy.vercel.app/?username=satyamstellar&theme=algolia" />
 </p>
 
 ---
