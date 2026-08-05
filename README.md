@@ -1,223 +1,104 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Satyam Tomar</h1>
 
-# Hi 👋, I'm Satyam Stellar
+<h3 align="center">
+A full stack developer passionate about building modern web apps, learning fast, solving problems, and shipping useful products.
+</h3>
 
-### Full Stack Developer • React • Next.js • Node.js • Shopify • WordPress
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Developer;React+%7C+Next.js+%7C+Node.js;Building+Modern+Web+Applications;Always+Learning+New+Technologies" />
-
-<br>
-
-<a href="https://github.com/satyamstellar">
-<img src="https://komarev.com/ghpvc/?username=satyamstellar&label=Profile%20Views&color=3b82f6&style=for-the-badge"/>
-</a>
-
-<a href="https://tryhackme.com/p/stellar0">
-<img src="https://tryhackme-badges.s3.amazonaws.com/stellar0.png"/>
-</a>
-
-</div>
+<p align="center">
+  <a href="https://github.com/SatyamStellar">
+    <img src="https://komarev.com/ghpvc/?username=SatyamStellar&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+  </a>
+  <a href="https://tryhackme.com/p/stellar0">
+    <img src="https://tryhackme-badges.s3.amazonaws.com/stellar0.png" alt="TryHackMe badge" />
+  </a>
+</p>
 
 ---
 
-# 💫 About Me
+### 💫 About Me
 
-- 🚀 Full Stack Developer
-- 💻 React, Next.js, Node.js & Express
-- 🛍️ Shopify Theme Development
-- 🌐 WordPress Development
-- 🗄️ MongoDB • PostgreSQL • MySQL
-- 🌱 Currently learning **Docker**, **Kubernetes**, and **AWS**
-- ⚡ Love building scalable applications
-- 📫 **satyam321tomar@gmail.com**
+- 🔭 I’m currently working on multiple personal projects  
+- 🌱 I’m currently learning backend development  
+- 💻 I build with React, Next.js, Node.js, Express, MongoDB, MySQL, PostgreSQL, Prisma, Tailwind CSS  
+- 🎨 I also work with Figma, Canva, Photoshop, and Illustrator  
+- 📫 Reach me at **satyam321tomar@gmail.com**
 
 ---
 
-# 🌍 Connect With Me
+### 🌐 Connect With Me
 
 <p align="left">
-
-<a href="https://github.com/satyamstellar">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="YOUR_LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="YOUR_INSTAGRAM">
-<img src="https://skillicons.dev/icons?i=instagram"/>
-</a>
-
-<a href="YOUR_DISCORD">
-<img src="https://skillicons.dev/icons?i=discord"/>
-</a>
-
+  <a href="https://github.com/SatyamStellar" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
+  </a>
 </p>
 
 ---
 
-# 🚀 Tech Stack
-
-### Languages
+### 💻 Tech Stack
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,c,cpp"/>
-
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,python,c,cpp" alt="Languages" />
 </p>
-
-### Frontend
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux"/>
-
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,vite,redux" alt="Frontend" />
 </p>
-
-### Backend
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,prisma"/>
-
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,prisma,firebase" alt="Backend and Database" />
 </p>
-
-### DevOps & Cloud
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions,vercel,netlify"/>
-
-</p>
-
-### Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=vscode,figma,postman,npm,pnpm"/>
-
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma,postman,npm,pnpm,vercel,netlify,docker" alt="Tools" />
 </p>
 
 ---
 
-# 🚀 Featured Projects
+### 🚀 Featured Projects
 
-| Project | Description |
-|---------|-------------|
-| 🎙️ Tapoori | Voice Social Platform Backend with Wallet & Lucky Box |
-| 📚 Booksy | REST API using Node.js + PostgreSQL + Prisma |
-| 🛍️ Shopify Store | Custom Shopify Themes & Liquid Development |
-| 🌍 MeetMux | Next.js + GSAP Animated Landing Page |
+- **Tapoori** — Voice social platform backend with wallet, lucky box, and agency system  
+- **Booksy** — Node.js, Express, PostgreSQL, Prisma REST API  
+- **Shopify Custom Store** — Theme development, product management, and Liquid customization  
+- **MeetMux** — Next.js storytelling site with GSAP, Framer Motion, and Tailwind CSS  
 
 ---
 
-# 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=satyamstellar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satyamstellar&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=satyamstellar&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=satyamstellar&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 📅 Contribution Calendar
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/3b82f6/satyamstellar" />
-
-</div>
-
----
-
-# 💻 Coding Profiles
+### 📊 GitHub Stats
 
 <p align="center">
-
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="https://tryhackme.com/p/stellar0">
-<img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red"/>
-</a>
-
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SatyamStellar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SatyamStellar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 ---
 
-# ⚙️ Development Environment
+### 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SatyamStellar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+### 📈 Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SatyamStellar&theme=tokyo-night&hide_border=true" alt="Activity graph" />
+</p>
+
+---
+
+### 🖥️ Workspace
 
 ```text
-OS        : Ubuntu Linux
-Editor    : VS Code
-Shell     : Bash
-Browser   : Brave
-Languages : JavaScript • TypeScript • Python
-```
-
----
-
-# 🌱 Currently Learning
-
-- Docker
-- Kubernetes
-- AWS
-- System Design
-- CI/CD
-
----
-
-# 💭 Quote
-
-> "First, solve the problem. Then, write the code."
-
----
-
-# 🐍 Snake Contribution
-
-> **Enable this after creating the GitHub Action mentioned below.**
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/satyamstellar/satyamstellar/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-<div align="center">
-
-### ⭐ Thanks for visiting!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:8B5CF6&height=120&section=footer"/>
-
-</div>
+OS       : Ubuntu Linux
+Editor   : VS Code
+Terminal : Bash
+Browser  : Brave
