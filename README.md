@@ -1,24 +1,186 @@
 <h1 align="center">Hi 👋, I'm Satyam Tomar</h1>
-<h3 align="center">- A dynamic tech enthusiast passionate about IT, quick to learn, adept at problem-solving, and fueled by curiosity. With a love for tackling challenges head-on, I'm always eager to explore and innovate.</h3>
 
-[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/stellar0.png)](https://tryhackme.com/p/stellar0)
+<h3 align="center">
+Full Stack Developer | React • Next.js • Node.js • MongoDB • Shopify • WordPress
+</h3>
 
-### 💫 About Me:
-🔭 I’m currently working on Multiple Personal Projects<br><br>🌱 I’m currently learning Backend<br><br>📫 How to reach me satyam321tomar@gmail.com
+<p align="center">
+Passionate about building scalable web applications, crafting modern UI/UX, and solving real-world problems through code.
+</p>
 
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)  ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=satyamstellar&theme=radical&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=satyamstellar&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=satyamstellar&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=satyamstellar&limit=5&theme=radical&combine_all_yearly_contributions=true)
+<p align="center">
+<a href="https://github.com/satyamstellar">
+<img src="https://komarev.com/ghpvc/?username=satyamstellar&label=Profile%20Views&color=0e75b6&style=flat" />
+</a>
+<a href="https://tryhackme.com/p/stellar0">
+<img src="https://tryhackme-badges.s3.amazonaws.com/stellar0.png" />
+</a>
+</p>
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=satyamstellar&icon=0&color=1)](https://visitcount.itsvg.in)
+# 💫 About Me
+
+- 🚀 Currently building **Full Stack Applications**
+- 🌱 Learning **System Design, Docker & DevOps**
+- 💻 Experienced in **React, Next.js, Node.js, Express, MongoDB & PostgreSQL**
+- 🛍️ Shopify Theme & App Development
+- 🎨 UI/UX Enthusiast
+- ⚡ Love solving DSA problems
+- 📫 Reach me at **satyam321tomar@gmail.com**
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+<a href="YOUR_LINK"><img src="https://skillicons.dev/icons?i=linkedin" height="45"/></a>
+<a href="YOUR_LINK"><img src="https://skillicons.dev/icons?i=twitter" height="45"/></a>
+<a href="YOUR_LINK"><img src="https://skillicons.dev/icons?i=instagram" height="45"/></a>
+<a href="YOUR_LINK"><img src="https://skillicons.dev/icons?i=discord" height="45"/></a>
+</p>
+
+---
+
+# 🚀 Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,python,c,cpp" />
+</p>
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,redux,bootstrap" />
+</p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,mongodb,mysql,postgres,firebase" />
+</p>
+
+### DevOps & Cloud
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,netlify,linux" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,figma,photoshop,illustrator,canva,postman,npm,pnpm" />
+</p>
+
+---
+
+# 📌 Featured Projects
+
+### 🚀 MeetMux
+
+A modern storytelling landing page built with Next.js, GSAP, Framer Motion and TailwindCSS.
+
+### 🛒 Shopify Custom Store
+
+Custom Shopify themes, product management, authentication, and Liquid development.
+
+### 📚 Booksy Backend
+
+Node.js + Express + PostgreSQL + Prisma REST API.
+
+### 🎙️ Tapoori
+
+Voice-based social platform backend with Wallet, Live Rooms, Lucky Box, and Agency System.
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=satyamstellar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satyamstellar&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=satyamstellar&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📈 Activity Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=satyamstellar&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Achievements
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=satyamstellar&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15"/>
+
+</p>
+
+---
+
+# ⚙️ Coding Profiles
+
+<p align="center">
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"/>
+</a>
+
+<a href="https://www.hackerrank.com/">
+<img src="https://img.shields.io/badge/HackerRank-green?style=for-the-badge&logo=hackerrank"/>
+</a>
+
+<a href="https://tryhackme.com/p/stellar0">
+<img src="https://img.shields.io/badge/TryHackMe-red?style=for-the-badge&logo=tryhackme"/>
+</a>
+
+</p>
+
+---
+
+# 💻 Workspace
+
+```text
+OS: Ubuntu Linux
+Editor: VS Code
+Browser: Brave
+Terminal: Bash
+```
+
+---
+
+# ✨ Quote
+
+> "Stay curious. Keep building. Ship products that solve real problems."
+
+---
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+
+</p>
+
+---
+
+<p align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=120&section=footer"/>
+
+</p>
