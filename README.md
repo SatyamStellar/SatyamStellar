@@ -32,6 +32,19 @@ I'm a Full Stack Developer who enjoys turning complex ideas into practical digit
 
 ---
 
+## 🌐 Full Stack Applications
+
+I build complete web applications, from the user interface to APIs, authentication, databases and deployment.
+
+| Stack | Technologies | What I Build |
+| --- | --- | --- |
+| **MERN** | MongoDB, Express.js, React, Node.js | Real-time apps, social platforms and dashboards |
+| **PERN** | PostgreSQL, Express.js, React, Node.js | Data-driven platforms with relational databases and REST APIs |
+| **Next.js** | Next.js, React, Tailwind CSS | Fast, SEO-friendly, interactive websites and web apps |
+| **PHP** | PHP, Laravel, MySQL, PostgreSQL | Custom backends, admin panels, eCommerce and business systems |
+
+---
+
 ## 🧑‍💻 What I Do
 
 | Area | Expertise |
@@ -113,6 +126,18 @@ A reusable plugin featuring **37 custom Elementor widgets**, dynamic content, Wo
 ---
 
 ## 🔍 Specialities
+
+<details>
+<summary><b>🌐 Full Stack Applications (MERN, PERN, Next.js, PHP)</b></summary>
+
+- **MERN:** MongoDB, Express.js, React and Node.js applications, including real-time features with Socket.IO
+- **PERN:** PostgreSQL, Express.js, React and Node.js applications with relational database design and Prisma ORM
+- **Next.js:** Responsive, interactive websites and web apps with React and Tailwind CSS
+- **PHP:** Custom backends and business systems with PHP, MySQL and PostgreSQL
+- REST API design, JWT authentication and third-party integrations
+- Deployment on Linux with Nginx and PM2, or on Vercel and Netlify
+
+</details>
 
 <details>
 <summary><b>⚡ WordPress & PHP Development</b></summary>
