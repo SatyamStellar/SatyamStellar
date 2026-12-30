@@ -103,9 +103,6 @@ I build complete web applications, from the user interface to APIs, authenticati
 Backend for a voice-based social application, with real-time communication, JWT authentication, and wallet, lucky box and agency systems.
 `Node.js` `Express.js` `MongoDB` `Mongoose` `Socket.IO`
 
-### 🛒 ANIEBAY: eCommerce & Business Management Platform
-Full-stack development and backend architecture, including API integrations, authentication, product batches, certificates and authenticity management.
-`PHP` `PostgreSQL` `REST APIs`
 
 ### 📚 Booksy: REST API Platform
 Backend application with a REST API architecture, database management and authentication.
